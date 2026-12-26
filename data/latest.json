@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T08:50:55Z",
+  "fetched_at": "2026-12-26T15:23:26Z",
   "station": "DoCode",
   "user": {
     "aff_code": "JraC",
@@ -1395,29 +1395,7 @@
       "ip": "",
       "request_id": "202611270425202994605118268d9d61ur5ZIYq",
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":3210,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
-    },
-    {
-      "id": 63,
-      "user_id": 6953,
-      "created_at": 1795683062,
-      "type": 2,
-      "content": "",
-      "username": "jiesener",
-      "token_name": "0.6",
-      "model_name": "gpt-5.6-terra",
-      "quota": 179093,
-      "prompt_tokens": 21953,
-      "completion_tokens": 321,
-      "use_time": 22,
-      "is_stream": true,
-      "channel": 227,
-      "channel_name": "",
-      "token_id": 7178,
-      "group": "gpt pro",
-      "ip": "",
-      "request_id": "202611260850402806383748268d9d6hiI5kAMo",
-      "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1622,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"reasoning_effort\":\"low\",\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     }
   ],
-  "log_count": 63
+  "log_count": 62
 }
