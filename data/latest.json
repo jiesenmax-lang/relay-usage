@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T10:32:11Z",
+  "fetched_at": "2027-01-01T18:27:12Z",
   "station": "DoCode",
   "user": {
     "aff_code": "JraC",
@@ -20,20 +20,86 @@
       },
       "sidebar_settings": true
     },
-    "quota": 242349942,
-    "request_count": 3333,
+    "quota": 242262206,
+    "request_count": 3336,
     "role": 1,
     "setting": "{\"gotify_priority\":0,\"sidebar_modules\":\"{\\\"chat\\\":{\\\"chat\\\":true,\\\"enabled\\\":true,\\\"playground\\\":true},\\\"console\\\":{\\\"detail\\\":true,\\\"enabled\\\":true,\\\"log\\\":true,\\\"midjourney\\\":true,\\\"task\\\":true,\\\"token\\\":true},\\\"personal\\\":{\\\"enabled\\\":true,\\\"personal\\\":true,\\\"topup\\\":true}}\"}",
     "sidebar_modules": "{\"chat\":{\"chat\":true,\"enabled\":true,\"playground\":true},\"console\":{\"detail\":true,\"enabled\":true,\"log\":true,\"midjourney\":true,\"task\":true,\"token\":true},\"personal\":{\"enabled\":true,\"personal\":true,\"topup\":true}}",
     "status": 1,
     "telegram_bound": false,
-    "used_quota": 1287082401,
+    "used_quota": 1287170137,
     "username": "jiesener",
     "wechat_bound": false
   },
   "logs": [
     {
       "id": 1,
+      "user_id": 6953,
+      "created_at": 1798818657,
+      "type": 2,
+      "content": "",
+      "username": "jiesener",
+      "token_name": "不精致",
+      "model_name": "gpt-6-astra",
+      "quota": 38720,
+      "prompt_tokens": 4090,
+      "completion_tokens": 14,
+      "use_time": 2,
+      "is_stream": false,
+      "channel": 497,
+      "channel_name": "",
+      "token_id": 21390,
+      "group": "GPT【不降智专用】",
+      "ip": "",
+      "request_id": "202701011550559883462708268d9d6PoOKotvS",
+      "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":3840,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":-1000,\"group_ratio\":11,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":11}"
+    },
+    {
+      "id": 2,
+      "user_id": 6953,
+      "created_at": 1798818547,
+      "type": 2,
+      "content": "",
+      "username": "jiesener",
+      "token_name": "不精致",
+      "model_name": "gpt-6-astra",
+      "quota": 45056,
+      "prompt_tokens": 4090,
+      "completion_tokens": 14,
+      "use_time": 1,
+      "is_stream": false,
+      "channel": 497,
+      "channel_name": "",
+      "token_id": 21390,
+      "group": "GPT【不降智专用】",
+      "ip": "",
+      "request_id": "20270101154906484892698268d9d6Bfx61MMP",
+      "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":3712,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":-1000,\"group_ratio\":11,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":11}"
+    },
+    {
+      "id": 3,
+      "user_id": 6953,
+      "created_at": 1798817918,
+      "type": 2,
+      "content": "",
+      "username": "jiesener",
+      "token_name": "不精致",
+      "model_name": "gpt-6-astra",
+      "quota": 3960,
+      "prompt_tokens": 7,
+      "completion_tokens": 13,
+      "use_time": 3,
+      "is_stream": false,
+      "channel": 500,
+      "channel_name": "",
+      "token_id": 21390,
+      "group": "GPT【不降智专用】",
+      "ip": "",
+      "request_id": "202701011538356002164788268d9d6WSJIvzgd",
+      "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":-1000,\"group_ratio\":11,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":11}"
+    },
+    {
+      "id": 4,
       "user_id": 6953,
       "created_at": 1798693841,
       "type": 2,
@@ -56,7 +122,7 @@
       "other": "{\"billing_source\":\"wallet\",\"cache_ratio\":0.025,\"cache_tokens\":0,\"completion_ratio\":5,\"frt\":-1000,\"group_ratio\":14,\"model_price\":-1,\"model_ratio\":4,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":14}"
     },
     {
-      "id": 2,
+      "id": 5,
       "user_id": 6953,
       "created_at": 1798693831,
       "type": 2,
@@ -78,7 +144,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigi5Z+656GAIiwgcCAqIDIgKyBjICogMTAgKyBjciAqIDAuMSArIGNjICogMi41KSA6IHRpZXIoIuWkp+S6jjI3MksiLCBwICogNCArIGMgKiAxNSArIGNyICogMC4yICsgY2MgKiA1KQ==\",\"frt\":-1000,\"group_ratio\":4.5,\"matched_tier\":\"基础\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":4.5}"
     },
     {
-      "id": 3,
+      "id": 6,
       "user_id": 6953,
       "created_at": 1798693828,
       "type": 2,
@@ -101,7 +167,7 @@
       "other": "{\"billing_source\":\"wallet\",\"cache_ratio\":0.025,\"cache_tokens\":0,\"completion_ratio\":5,\"frt\":-1000,\"group_ratio\":14,\"model_price\":-1,\"model_ratio\":4,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":14}"
     },
     {
-      "id": 4,
+      "id": 7,
       "user_id": 6953,
       "created_at": 1798693826,
       "type": 2,
@@ -123,7 +189,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigi5Z+656GAIiwgcCAqIDIgKyBjICogMTAgKyBjciAqIDAuNSArIGNjICogMS4yNSkgOiB0aWVyKCLlpKfkuo4yNzJLIiwgcCAqIDQgKyBjICogMTUgKyBjciAqIDEgKyBjYyAqIDIuNSk=\",\"frt\":-1000,\"group_ratio\":11,\"matched_tier\":\"基础\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":11}"
     },
     {
-      "id": 5,
+      "id": 8,
       "user_id": 6953,
       "created_at": 1797051265,
       "type": 2,
@@ -145,7 +211,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":1811,\"group_ratio\":4.5,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":4.5}"
     },
     {
-      "id": 6,
+      "id": 9,
       "user_id": 6953,
       "created_at": 1797037428,
       "type": 2,
@@ -167,7 +233,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":76928,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":1822,\"group_ratio\":4.5,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":4.5}"
     },
     {
-      "id": 7,
+      "id": 10,
       "user_id": 6953,
       "created_at": 1797037386,
       "type": 2,
@@ -189,7 +255,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":1354,\"group_ratio\":4.5,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":4.5}"
     },
     {
-      "id": 8,
+      "id": 11,
       "user_id": 6953,
       "created_at": 1796908840,
       "type": 2,
@@ -211,7 +277,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":69248,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":960,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 9,
+      "id": 12,
       "user_id": 6953,
       "created_at": 1796908724,
       "type": 2,
@@ -233,7 +299,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":1630,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 10,
+      "id": 13,
       "user_id": 6953,
       "created_at": 1796872508,
       "type": 2,
@@ -255,7 +321,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":4058,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 11,
+      "id": 14,
       "user_id": 6953,
       "created_at": 1796872334,
       "type": 2,
@@ -277,7 +343,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":3753,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 12,
+      "id": 15,
       "user_id": 6953,
       "created_at": 1796872292,
       "type": 2,
@@ -299,7 +365,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":-1000,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 13,
+      "id": 16,
       "user_id": 6953,
       "created_at": 1796872284,
       "type": 2,
@@ -321,7 +387,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":4117,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 14,
+      "id": 17,
       "user_id": 6953,
       "created_at": 1796871597,
       "type": 2,
@@ -343,7 +409,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":4503,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 15,
+      "id": 18,
       "user_id": 6953,
       "created_at": 1796828367,
       "type": 2,
@@ -365,7 +431,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDw9IDI3MjAwMCA/IHRpZXIoIuWfuuehgOahoyA8MjcyayIsIHAgKiAxMCArIGMgKiA1MCArIGNyICogMSArIGNjICogMTIuNSkgOiB0aWVyKCI+IDI3MmsiLCBwICogMjAgKyBjICogNzUgKyBjciAqIDIgKyBjYyAqIDI1KQ==\",\"frt\":1100,\"group_ratio\":6,\"matched_tier\":\"基础档 \\u003c272k\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 16,
+      "id": 19,
       "user_id": 6953,
       "created_at": 1796306345,
       "type": 2,
@@ -387,7 +453,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":51541,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2590,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 17,
+      "id": 20,
       "user_id": 6953,
       "created_at": 1796305994,
       "type": 2,
@@ -409,7 +475,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":50764,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2126,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 18,
+      "id": 21,
       "user_id": 6953,
       "created_at": 1796304983,
       "type": 2,
@@ -431,7 +497,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":50893,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":3339,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 19,
+      "id": 22,
       "user_id": 6953,
       "created_at": 1796293173,
       "type": 2,
@@ -453,7 +519,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2360,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 20,
+      "id": 23,
       "user_id": 6953,
       "created_at": 1796292634,
       "type": 2,
@@ -475,7 +541,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1611,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 21,
+      "id": 24,
       "user_id": 6953,
       "created_at": 1796285551,
       "type": 2,
@@ -497,7 +563,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1797,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 22,
+      "id": 25,
       "user_id": 6953,
       "created_at": 1796282396,
       "type": 2,
@@ -519,7 +585,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1329,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 23,
+      "id": 26,
       "user_id": 6953,
       "created_at": 1796281761,
       "type": 2,
@@ -541,7 +607,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2015,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 24,
+      "id": 27,
       "user_id": 6953,
       "created_at": 1796279949,
       "type": 2,
@@ -563,7 +629,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":38034,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2711,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 25,
+      "id": 28,
       "user_id": 6953,
       "created_at": 1796279566,
       "type": 2,
@@ -585,7 +651,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2039,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 26,
+      "id": 29,
       "user_id": 6953,
       "created_at": 1796277645,
       "type": 2,
@@ -607,7 +673,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":1179,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1224,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 27,
+      "id": 30,
       "user_id": 6953,
       "created_at": 1796277249,
       "type": 2,
@@ -629,7 +695,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1800,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 28,
+      "id": 31,
       "user_id": 6953,
       "created_at": 1796273714,
       "type": 2,
@@ -651,7 +717,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":36396,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1307,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 29,
+      "id": 32,
       "user_id": 6953,
       "created_at": 1796273386,
       "type": 2,
@@ -673,7 +739,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":45114,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2698,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 30,
+      "id": 33,
       "user_id": 6953,
       "created_at": 1796271728,
       "type": 2,
@@ -695,7 +761,7 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":4916,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":2176,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     },
     {
-      "id": 31,
+      "id": 34,
       "user_id": 6953,
       "created_at": 1796271245,
       "type": 2,
@@ -717,5 +783,5 @@
       "other": "{\"billing_mode\":\"tiered_expr\",\"billing_source\":\"wallet\",\"cache_ratio\":0,\"cache_tokens\":0,\"completion_ratio\":0,\"expr_b64\":\"bGVuIDwgMjcyMDAwID8gdGllcigiYmFzZSIsIHAgKiAyLjUgKyBjICogMTUgKyBjciAqIDAuMjUgKyBjYyAqIDQpIDogdGllcigi77yeMjcySyIsIHAgKiA0ICsgYyAqIDIwICsgY3IgKiAwLjUgKyBjYyAqIDgp\",\"frt\":1964,\"group_ratio\":6,\"matched_tier\":\"base\",\"model_price\":0,\"model_ratio\":0,\"request_conversion\":[\"OpenAI Compatible\"],\"request_path\":\"/v1/chat/completions\",\"user_group_ratio\":6}"
     }
   ],
-  "log_count": 31
+  "log_count": 34
 }
